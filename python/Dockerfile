@@ -2,7 +2,7 @@
 
 # This enforces that the packages downloaded from the repositories are the same
 # for the defined date, no matter when the image is built.
-ARG APT_UPDATE_SNAPSHOT=20261115T030400Z
+ARG APT_UPDATE_SNAPSHOT=20261213T030400Z
 ARG MACHINE_GUEST_TOOLS_VERSION=0.18.1
 ARG MACHINE_GUEST_TOOLS_SHA256SUM=aa669d8b6f2b24554f144d8915697ee157b9837bf87e86bdc58e516f89cf5060
 
